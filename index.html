@@ -145,6 +145,10 @@ function gambar(){
     tombol(r.batal?'Aktifkan':'Batalkan',()=>{
       if(confirm((r.batal?'Aktifkan':'Batalkan')+' '+r.nomor+'?'))api({aksi:'batal',urut:r.urut,batal:!r.batal});
     });
+    tombol('Hapus',()=>{
+      if(confirm('Hapus '+r.nomor+'? Untuk surat yang batal dipakai, gunakan Batalkan.'))
+        api({aksi:'hapus',urut:r.urut,nomorSurat:r.nomor}).then(h=>{if(h){kosongkan();pesan('Surat dihapus.')}});
+    });
   }
 }
 function kunciIsian(on){
