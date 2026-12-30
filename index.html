@@ -3,6 +3,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Surat Keluar KUA Wuluhan</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0e5c42">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
 <style>
@@ -69,6 +73,7 @@ small{display:block;font-weight:400;min-height:2.6em}
 <button class="p">Simpan pengaturan</button> <button type="button" id="tutup">Tutup</button></form>
 </div></main>
 <script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 // GANTI dengan URL Web app dari Apps Script (berakhiran /exec)
 const API_URL='https://script.google.com/macros/s/AKfycbxoLBWci5SjNsdajpKtSjqJEVmYFWCZPp_Vp_DSVpiTFKjKQfsrgWcasrIzOmFyzAqZ5w/exec';
 const $=id=>document.getElementById(id);
